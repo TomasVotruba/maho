@@ -20,10 +20,7 @@ class Mage_GiftMessage_Model_Api extends Mage_Checkout_Model_Api_Resource_Produc
      */
     protected function _prepareData(array $arr): array
     {
-        if (is_array($arr)) {
-            return $arr;
-        }
-        return [];
+        return $arr;
     }
 
     /**

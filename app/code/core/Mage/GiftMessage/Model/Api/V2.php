@@ -43,17 +43,14 @@ class Mage_GiftMessage_Model_Api_V2 extends Mage_GiftMessage_Model_Api
             $arr = $this->_prepareData($arr);
             return parent::_prepareData($arr);
         }
-        if (is_array($data)) {
-            foreach ($data as $key => $value) {
-                if (is_object($value) || is_array($value)) {
-                    $data[$key] = $this->_prepareData($value);
-                } else {
-                    $data[$key] = $value;
-                }
+        foreach ($data as $key => $value) {
+            if (is_object($value) || is_array($value)) {
+                $data[$key] = $this->_prepareData($value);
+            } else {
+                $data[$key] = $value;
             }
-            return parent::_prepareData($data);
         }
-        return $data;
+        return parent::_prepareData($data);
     }
 
     /**
