@@ -64,7 +64,6 @@ class Mage_Adminhtml_Block_Catalog_Product_Attribute_Edit_Tab_System extends Mag
             if ($model->getIsGlobal()) {
                 #$form->getElement('is_global')->setDisabled(true);
             }
-        } else {
         }
 
         $this->setForm($form);

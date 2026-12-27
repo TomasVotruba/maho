@@ -120,8 +120,7 @@ class Tree
      */
     public function getPath(float|int|Node|string|null $node): array
     {
-        if ($node instanceof Node) {
-        } elseif (is_numeric($node)) {
+        if (is_numeric($node)) {
             if ($_node = $this->getNodeById(is_float($node) ? (int) $node : $node)) {
                 return $_node->getPath();
             }
