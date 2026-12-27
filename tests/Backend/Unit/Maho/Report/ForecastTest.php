@@ -27,7 +27,7 @@ it('counts the hours of today in the pace', function () use ($at): void {
     expect(Forecast::atPace(950.0, $start, $end, $at('2026-11-10 12:00')))->toEqualWithDelta(950.0 * 30 / 9.5, 0.0001);
 });
 
-it('forecasts the end of the year, with the length of a leap year', function () use ($at): void {
+it('forecasts the end of the year, with the length of a leap year', function (): void {
     // In UTC, because the change to summer time takes one hour from the days so far
     $now = new DateTimeImmutable('2028-07-02 00:00', new DateTimeZone('UTC'));
     [$start, $end] = Forecast::calendarPeriod(DateRange::ThisYear, $now);

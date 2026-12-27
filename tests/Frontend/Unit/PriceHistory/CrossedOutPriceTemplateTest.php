@@ -185,7 +185,7 @@ it('adds the notice to the price template, but not to an MSRP', function (string
     'MSRP' => ['catalog/product/price_msrp_noform.phtml', false],
 ]);
 
-it('gives the Markdown product page the crossed-out price', function () use ($product, $money): void {
+it('gives the Markdown product page the crossed-out price', function () use ($product): void {
     $price = static fn(Mage_Catalog_Model_Product $product): string => new ReflectionMethod(Maho_ContentNegotiation_Model_Renderer_Product::class, 'price')
         ->invoke(new Maho_ContentNegotiation_Model_Renderer_Product(), $product);
 

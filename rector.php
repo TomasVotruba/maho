@@ -68,6 +68,7 @@ return RectorConfig::configure()
         DeadCode\Cast\RecastingRemovalRector::class,
         DeadCode\ClassMethod\RemoveUselessParamTagRector::class,
         DeadCode\ClassMethod\RemoveUselessReturnTagRector::class,
+        DeadCode\Closure\RemoveUnusedClosureVariableUseRector::class,
         DeadCode\Concat\RemoveConcatAutocastRector::class,
         DeadCode\MethodCall\RemoveNullArgOnNullDefaultParamRector::class,
         DeadCode\Property\RemoveUselessVarTagRector::class,
